@@ -1,0 +1,1 @@
+Here are some frequently asked questions about the _FECGSYN_
