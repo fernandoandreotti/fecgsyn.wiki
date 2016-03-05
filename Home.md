@@ -6,7 +6,4 @@ _FECGSYN_ is fruit of the collaboration between the Department of Engineering Sc
 _FECGSYN_ is also available at Physionet under [https://www.physionet.org/physiotools/ipmcode/fecgsyn/](https://www.physionet.org/physiotools/ipmcode/fecgsyn/)
 ## Screenshots
 
-## License
-All the code is freely available under the <a href="http://www.gnu.org/licenses/gpl.txt" target="other">GNU General Public License 3.0</a> (General Public License). 
 
-# References
