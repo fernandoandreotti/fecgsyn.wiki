@@ -1,6 +1,6 @@
 [[Home]]<br>
 [[Getting Started]]<br>
-&nbsp;&nbsp;[[Getting-Started#downloading]]<br>
-&nbsp;&nbsp;[[Getting-Started#installing]]<br>
+&nbsp;&nbsp;[[Donwloading and Installing]]<br>
+&nbsp;&nbsp;[[Examples]]<br>
 [[Collaborating]]<br>
 [[FAQ]]<br>
