@@ -10,6 +10,7 @@ If you have git installed and would rather have the latest stable _FECGSYN_, you
 Simply extract the compressed package or include your git folder to Matlab/Octave's path.
 
 Matlab users can download and install the toolbox using the following code lines:
+
     cd('<desired_folder>')
     fecgsyn_url='https://github.com/fernandoandreotti/fecgsyn/releases/download/v1.0/fecgsyn-master.zip';
     urlwrite(fecgsyn_url,'fecgsyn_toolbox.zip');
