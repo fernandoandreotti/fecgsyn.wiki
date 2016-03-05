@@ -2,8 +2,10 @@
 The latest stable version of the source code for MATLAB/Octave is available in [compressed format here](https://github.com/fernandoandreotti/fecgsyn/releases/download/v1.0/fecgsyn-master.zip). 
 
 If you have git installed and would rather have the latest stable _FECGSYN_, you may consider cloning branch master from GitHub.
- 
-`git clone https://github.com/fernandoandreotti/fecgsyn.git`
+
+```bash 
+git clone https://github.com/fernandoandreotti/fecgsyn.git
+```
 
 # Installing
 
