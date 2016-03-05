@@ -1,7 +1,7 @@
 [[Home]]<br>
 &nbsp;&nbsp;[[Referencing FECGSYN]]<br>
 &nbsp;&nbsp;[[History]]<br>
-&nbsp;&nbsp;[[Lincense]]<br>
+&nbsp;&nbsp;[[License]]<br>
 [[Getting Started]]<br>
 &nbsp;&nbsp;[[Donwloading and Installing]]<br>
 &nbsp;&nbsp;[[Examples]]<br>
