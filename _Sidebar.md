@@ -4,3 +4,4 @@
 &nbsp;&nbsp;[[Examples]]<br>
 [[Collaborating]]<br>
 [[FAQ]]<br>
+[[Change log]]<br>
