@@ -1,7 +1,4 @@
-[[Home]]
-
-[[Getting Started]]
-
-[[Collaborating]]
-
-[[FAQ]]
+*[[Home]]
+*[[Getting Started]]
+*[[Collaborating]]
+*[[FAQ]]
